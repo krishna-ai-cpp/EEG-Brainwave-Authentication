@@ -143,11 +143,11 @@ PhysioNet reference: Goldberger AL et al. PhysioBank, PhysioToolkit, and PhysioN
 
 Original Ubuntu project files, recordings, previous results, and environment were preserved. Only reviewed source and dependency files are published. `requirements-installed.txt` records the already installed Ubuntu environment; `requirements.txt` is the original dependency list. No credentials or private EEG artifacts are included.
 
-## 📸 Preview
+## Preview
 
-_Screenshots and demo GIFs coming soon — as the project grows, visuals will be added here._
+<p>
+  <img src="docs/preview/preview.png" width="49%" alt="EEG Lab — Inspect EEG signals">
+  <img src="docs/preview/demo.gif" width="49%" alt="EEG Lab — Check recording quality">
+</p>
 
-<!--
-To add a preview: drop images into docs/preview/ and uncomment:
-![Preview](docs/preview/preview.png)
--->
+<!-- Replace docs/preview/preview.png with a screenshot and docs/preview/demo.gif with a demo GIF. Keep these filenames to update the preview automatically. -->
