@@ -10,3 +10,15 @@ data/
 *.csv
 *.log
 .vscode/
+
+# EEG local-only data/results (never push subject data or checkpoints)
+professor_data/
+professor_results/
+data/
+.region-venv/
+ubuntu-verification-results/
+evaluation_results/
+original-results/
+*.joblib
+*.pt
+__pycache__/
