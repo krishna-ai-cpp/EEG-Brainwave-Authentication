@@ -142,3 +142,12 @@ PhysioNet reference: Goldberger AL et al. PhysioBank, PhysioToolkit, and PhysioN
 `hello.py` SHA-256: `5d0b732f70042407649b43091d0005f84634edd6e52b2ee655765cc5125a4be9`.
 
 Original Ubuntu project files, recordings, previous results, and environment were preserved. Only reviewed source and dependency files are published. `requirements-installed.txt` records the already installed Ubuntu environment; `requirements.txt` is the original dependency list. No credentials or private EEG artifacts are included.
+
+## 📸 Preview
+
+_Screenshots and demo GIFs coming soon — as the project grows, visuals will be added here._
+
+<!--
+To add a preview: drop images into docs/preview/ and uncomment:
+![Preview](docs/preview/preview.png)
+-->
